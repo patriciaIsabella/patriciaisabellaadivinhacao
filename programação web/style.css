@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, sans-serif;
+    background-image: url('bob espoja.webp') ;
+    background-size: 300px;
+    color: #333;
+    text-align: center;
+    padding: 20px;  
+    min-height: 100vh;
+    min-width: 100vw;
+    margin: 10px;
+}
+#conteudo{
+    background: linear-gradient(transparent, rgba(248, 215, 65, 0.945)), url('fundo.webp');
+    background-color: rgb(231, 231, 231);
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 50px;
+    align-items: center;
+    align-content: center;
+}
+#conteudo h1{
+    color: #ce1111;
+}
+#conteudo h2{
+    color: #0b610b;
+}
+#conteudo p{
+    color: #000000;
+}
+.botao{
+    background-color: #0b610b;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
